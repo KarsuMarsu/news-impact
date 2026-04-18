@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Impact Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📊 News Impact Analyzer</h1>
+        <p class="subtitle">Quantify how news moves stocks – short, medium, long term</p>
+        
+        <div class="controls">
+            <input type="text" id="tickerInput" placeholder="Enter ticker (e.g., AAPL)" value="AAPL">
+            <button id="analyzeBtn">Analyze Latest News</button>
+        </div>
+        
+        <div id="loading" class="loading hidden">🔄 Fetching and analyzing...</div>
+        
+        <div id="results" class="results hidden">
+            <div class="card">
+                <h2>📰 Latest News Impact</h2>
+                <div id="newsList"></div>
+            </div>
+            <div class="card">
+                <h2>📈 Composite Impact Score</h2>
+                <div id="impactScore"></div>
+            </div>
+            <div class="card">
+                <h2>⏳ Time Decay & Duration</h2>
+                <div id="timeDecay"></div>
+            </div>
+            <div class="card">
+                <h2>🏭 Industry Propagation</h2>
+                <div id="propagation"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

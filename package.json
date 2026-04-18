@@ -1,0 +1,13 @@
+{
+    "name": "news-impact-analyzer",
+    "version": "1.0.0",
+    "scripts": {
+        "dev": "vercel dev"
+    },
+    "dependencies": {
+        "@supabase/supabase-js": "^2.39.0"
+    },
+    "devDependencies": {
+        "vercel": "^32.0.0"
+    }
+}

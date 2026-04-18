@@ -1,0 +1,18 @@
+{
+    "functions": {
+        "api/*.js": {
+            "runtime": "nodejs20.x",
+            "maxDuration": 10
+        }
+    },
+    "rewrites": [
+        { "source": "/(.*)", "destination": "/" }
+    ],
+    "env": {
+        "GROQ_API_KEY": "@groq-api-key",
+        "NEWSDATA_API_KEY": "@newsdata-api-key",
+        "ALPHA_VANTAGE_API_KEY": "@alpha-vantage-api-key",
+        "SUPABASE_URL": "@supabase-url",
+        "SUPABASE_ANON_KEY": "@supabase-anon-key"
+    }
+}
